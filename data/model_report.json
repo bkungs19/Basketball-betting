@@ -4,405 +4,400 @@
  "holdout_rows": 28003,
  "markets": {
   "points": {
-   "mae_model": 5.051,
+   "mae_model": 5.052,
    "mae_recent_average": 5.242,
-   "brier_model": 0.2354,
+   "brier_model": 0.2351,
    "brier_base_rate": 0.249,
-   "pick_accuracy": 0.5958,
-   "strong_pick_accuracy": 0.6669,
-   "strong_pick_share": 0.4158,
+   "pick_accuracy": 0.5994,
+   "strong_pick_accuracy": 0.6753,
+   "strong_pick_share": 0.3966,
    "calibration": [
     {
-     "predicted": 0.245,
-     "actual": 0.173,
-     "n": 179
+     "predicted": 0.263,
+     "actual": 0.215,
+     "n": 424
     },
     {
-     "predicted": 0.366,
-     "actual": 0.34,
-     "n": 1753
+     "predicted": 0.374,
+     "actual": 0.345,
+     "n": 1384
     },
     {
      "predicted": 0.458,
-     "actual": 0.443,
-     "n": 3282
+     "actual": 0.438,
+     "n": 3348
     },
     {
      "predicted": 0.528,
-     "actual": 0.523,
-     "n": 1694
+     "actual": 0.526,
+     "n": 1792
     },
     {
-     "predicted": 0.639,
-     "actual": 0.634,
-     "n": 1338
+     "predicted": 0.63,
+     "actual": 0.635,
+     "n": 1141
     },
     {
-     "predicted": 0.778,
-     "actual": 0.708,
-     "n": 144
+     "predicted": 0.731,
+     "actual": 0.698,
+     "n": 308
     },
     {
-     "predicted": 0.833,
-     "actual": 0.81,
-     "n": 79
+     "predicted": 0.838,
+     "actual": 0.798,
+     "n": 89
     }
    ]
   },
   "rebounds": {
-   "mae_model": 1.99,
+   "mae_model": 1.988,
    "mae_recent_average": 2.019,
-   "brier_model": 0.227,
+   "brier_model": 0.2269,
    "brier_base_rate": 0.2482,
-   "pick_accuracy": 0.6206,
-   "strong_pick_accuracy": 0.6983,
-   "strong_pick_share": 0.4904,
+   "pick_accuracy": 0.6189,
+   "strong_pick_accuracy": 0.692,
+   "strong_pick_share": 0.5329,
    "calibration": [
     {
      "predicted": 0.172,
-     "actual": 0.155,
-     "n": 148
+     "actual": 0.157,
+     "n": 159
     },
     {
-     "predicted": 0.266,
-     "actual": 0.245,
-     "n": 1024
+     "predicted": 0.262,
+     "actual": 0.247,
+     "n": 880
     },
     {
-     "predicted": 0.37,
-     "actual": 0.368,
-     "n": 1835
+     "predicted": 0.372,
+     "actual": 0.363,
+     "n": 2235
     },
     {
-     "predicted": 0.454,
-     "actual": 0.432,
-     "n": 1971
+     "predicted": 0.45,
+     "actual": 0.433,
+     "n": 1453
     },
     {
-     "predicted": 0.568,
-     "actual": 0.527,
-     "n": 2370
+     "predicted": 0.562,
+     "actual": 0.517,
+     "n": 2526
     },
     {
-     "predicted": 0.643,
-     "actual": 0.698,
-     "n": 506
+     "predicted": 0.651,
+     "actual": 0.685,
+     "n": 785
     },
     {
-     "predicted": 0.738,
-     "actual": 0.744,
-     "n": 562
+     "predicted": 0.745,
+     "actual": 0.781,
+     "n": 361
     },
     {
-     "predicted": 0.818,
-     "actual": 0.829,
-     "n": 76
+     "predicted": 0.807,
+     "actual": 0.768,
+     "n": 69
     }
    ]
   },
   "assists": {
-   "mae_model": 1.533,
+   "mae_model": 1.534,
    "mae_recent_average": 1.576,
-   "brier_model": 0.2177,
+   "brier_model": 0.2178,
    "brier_base_rate": 0.2477,
-   "pick_accuracy": 0.6437,
-   "strong_pick_accuracy": 0.7063,
-   "strong_pick_share": 0.6543,
+   "pick_accuracy": 0.6399,
+   "strong_pick_accuracy": 0.7162,
+   "strong_pick_share": 0.5957,
    "calibration": [
     {
-     "predicted": 0.184,
-     "actual": 0.179,
-     "n": 918
+     "predicted": 0.165,
+     "actual": 0.149,
+     "n": 483
     },
     {
-     "predicted": 0.277,
-     "actual": 0.266,
-     "n": 1027
+     "predicted": 0.25,
+     "actual": 0.242,
+     "n": 1268
     },
     {
-     "predicted": 0.37,
-     "actual": 0.365,
-     "n": 1476
+     "predicted": 0.354,
+     "actual": 0.339,
+     "n": 1120
     },
     {
-     "predicted": 0.467,
-     "actual": 0.447,
-     "n": 1203
+     "predicted": 0.434,
+     "actual": 0.419,
+     "n": 1291
     },
     {
-     "predicted": 0.539,
-     "actual": 0.509,
-     "n": 1742
+     "predicted": 0.53,
+     "actual": 0.496,
+     "n": 2153
     },
     {
      "predicted": 0.658,
-     "actual": 0.646,
-     "n": 1451
+     "actual": 0.647,
+     "n": 1495
     },
     {
-     "predicted": 0.75,
-     "actual": 0.733,
-     "n": 255
+     "predicted": 0.762,
+     "actual": 0.721,
+     "n": 280
     },
     {
-     "predicted": 0.824,
+     "predicted": 0.805,
      "actual": 0.784,
-     "n": 310
+     "n": 245
     },
     {
-     "predicted": 0.94,
-     "actual": 0.9,
-     "n": 90
+     "predicted": 0.931,
+     "actual": 0.864,
+     "n": 140
     }
    ]
   },
   "threePointersMade": {
-   "mae_model": 1.024,
+   "mae_model": 1.023,
    "mae_recent_average": 1.022,
    "brier_model": 0.1963,
    "brier_base_rate": 0.2397,
-   "pick_accuracy": 0.6889,
-   "strong_pick_accuracy": 0.7514,
-   "strong_pick_share": 0.6929,
+   "pick_accuracy": 0.6896,
+   "strong_pick_accuracy": 0.7463,
+   "strong_pick_share": 0.7293,
    "calibration": [
     {
-     "predicted": 0.03,
+     "predicted": 0.029,
      "actual": 0.025,
-     "n": 852
+     "n": 849
     },
     {
-     "predicted": 0.157,
-     "actual": 0.156,
-     "n": 409
+     "predicted": 0.161,
+     "actual": 0.166,
+     "n": 361
     },
     {
-     "predicted": 0.257,
-     "actual": 0.231,
-     "n": 1191
+     "predicted": 0.248,
+     "actual": 0.226,
+     "n": 1201
     },
     {
-     "predicted": 0.359,
-     "actual": 0.351,
-     "n": 2110
+     "predicted": 0.361,
+     "actual": 0.344,
+     "n": 2152
     },
     {
-     "predicted": 0.461,
-     "actual": 0.444,
-     "n": 971
+     "predicted": 0.465,
+     "actual": 0.464,
+     "n": 1397
     },
     {
-     "predicted": 0.537,
-     "actual": 0.54,
-     "n": 1645
+     "predicted": 0.531,
+     "actual": 0.539,
+     "n": 909
     },
     {
      "predicted": 0.632,
      "actual": 0.648,
-     "n": 392
+     "n": 810
     },
     {
-     "predicted": 0.734,
-     "actual": 0.732,
-     "n": 586
+     "predicted": 0.743,
+     "actual": 0.729,
+     "n": 461
     },
     {
-     "predicted": 0.805,
-     "actual": 0.79,
-     "n": 319
+     "predicted": 0.815,
+     "actual": 0.801,
+     "n": 371
     }
    ]
   },
   "points+rebounds+assists": {
-   "mae_model": 6.349,
+   "mae_model": 6.353,
    "mae_recent_average": 6.691,
-   "brier_model": 0.2332,
+   "brier_model": 0.2334,
    "brier_base_rate": 0.2489,
-   "pick_accuracy": 0.5953,
-   "strong_pick_accuracy": 0.6819,
-   "strong_pick_share": 0.3278,
+   "pick_accuracy": 0.608,
+   "strong_pick_accuracy": 0.6948,
+   "strong_pick_share": 0.2935,
    "calibration": [
     {
-     "predicted": 0.179,
-     "actual": 0.16,
-     "n": 212
+     "predicted": 0.171,
+     "actual": 0.147,
+     "n": 143
     },
     {
-     "predicted": 0.281,
-     "actual": 0.267,
-     "n": 300
+     "predicted": 0.272,
+     "actual": 0.244,
+     "n": 409
     },
     {
-     "predicted": 0.321,
-     "actual": 0.301,
-     "n": 627
+     "predicted": 0.332,
+     "actual": 0.33,
+     "n": 581
     },
     {
-     "predicted": 0.433,
-     "actual": 0.393,
-     "n": 2591
+     "predicted": 0.455,
+     "actual": 0.417,
+     "n": 4176
     },
     {
-     "predicted": 0.527,
-     "actual": 0.508,
-     "n": 3135
+     "predicted": 0.563,
+     "actual": 0.547,
+     "n": 1842
     },
     {
-     "predicted": 0.627,
-     "actual": 0.58,
-     "n": 1019
+     "predicted": 0.642,
+     "actual": 0.61,
+     "n": 774
     },
     {
-     "predicted": 0.718,
-     "actual": 0.735,
-     "n": 479
-    },
-    {
-     "predicted": 0.831,
-     "actual": 0.784,
-     "n": 125
+     "predicted": 0.736,
+     "actual": 0.733,
+     "n": 514
     }
    ]
   },
   "points+rebounds": {
    "mae_model": 5.894,
    "mae_recent_average": 6.146,
-   "brier_model": 0.2347,
+   "brier_model": 0.2346,
    "brier_base_rate": 0.2489,
-   "pick_accuracy": 0.6005,
-   "strong_pick_accuracy": 0.6808,
-   "strong_pick_share": 0.3068,
+   "pick_accuracy": 0.6028,
+   "strong_pick_accuracy": 0.6902,
+   "strong_pick_share": 0.2971,
    "calibration": [
     {
-     "predicted": 0.239,
-     "actual": 0.204,
-     "n": 319
+     "predicted": 0.212,
+     "actual": 0.188,
+     "n": 202
     },
     {
-     "predicted": 0.35,
-     "actual": 0.308,
-     "n": 858
+     "predicted": 0.354,
+     "actual": 0.307,
+     "n": 1227
     },
     {
-     "predicted": 0.446,
-     "actual": 0.415,
-     "n": 3462
+     "predicted": 0.452,
+     "actual": 0.42,
+     "n": 3419
     },
     {
-     "predicted": 0.537,
-     "actual": 0.534,
-     "n": 2443
+     "predicted": 0.549,
+     "actual": 0.548,
+     "n": 2568
     },
     {
-     "predicted": 0.655,
-     "actual": 0.61,
-     "n": 1168
+     "predicted": 0.668,
+     "actual": 0.596,
+     "n": 674
     },
     {
-     "predicted": 0.742,
-     "actual": 0.796,
-     "n": 225
+     "predicted": 0.738,
+     "actual": 0.763,
+     "n": 392
     }
    ]
   },
   "points+assists": {
-   "mae_model": 5.489,
+   "mae_model": 5.493,
    "mae_recent_average": 5.761,
-   "brier_model": 0.2319,
+   "brier_model": 0.2324,
    "brier_base_rate": 0.2491,
-   "pick_accuracy": 0.6077,
-   "strong_pick_accuracy": 0.7076,
-   "strong_pick_share": 0.3091,
+   "pick_accuracy": 0.6081,
+   "strong_pick_accuracy": 0.7094,
+   "strong_pick_share": 0.2873,
    "calibration": [
     {
-     "predicted": 0.15,
-     "actual": 0.097,
-     "n": 62
+     "predicted": 0.146,
+     "actual": 0.091,
+     "n": 66
     },
     {
-     "predicted": 0.236,
-     "actual": 0.202,
-     "n": 282
+     "predicted": 0.231,
+     "actual": 0.214,
+     "n": 280
     },
     {
-     "predicted": 0.33,
-     "actual": 0.289,
-     "n": 830
+     "predicted": 0.336,
+     "actual": 0.284,
+     "n": 802
     },
     {
-     "predicted": 0.442,
-     "actual": 0.416,
-     "n": 3527
+     "predicted": 0.44,
+     "actual": 0.411,
+     "n": 3450
     },
     {
-     "predicted": 0.549,
-     "actual": 0.531,
-     "n": 2358
+     "predicted": 0.545,
+     "actual": 0.539,
+     "n": 2621
     },
     {
-     "predicted": 0.645,
-     "actual": 0.64,
-     "n": 914
+     "predicted": 0.67,
+     "actual": 0.637,
+     "n": 747
     },
     {
      "predicted": 0.755,
-     "actual": 0.711,
-     "n": 388
+     "actual": 0.7,
+     "n": 383
     },
     {
-     "predicted": 0.82,
-     "actual": 0.831,
-     "n": 142
+     "predicted": 0.821,
+     "actual": 0.816,
+     "n": 158
     }
    ]
   },
   "rebounds+assists": {
-   "mae_model": 2.757,
+   "mae_model": 2.76,
    "mae_recent_average": 2.834,
    "brier_model": 0.2318,
    "brier_base_rate": 0.248,
-   "pick_accuracy": 0.6059,
-   "strong_pick_accuracy": 0.6692,
-   "strong_pick_share": 0.5203,
+   "pick_accuracy": 0.6084,
+   "strong_pick_accuracy": 0.6824,
+   "strong_pick_share": 0.4258,
    "calibration": [
     {
-     "predicted": 0.176,
-     "actual": 0.109,
-     "n": 101
+     "predicted": 0.131,
+     "actual": 0.129,
+     "n": 70
     },
     {
-     "predicted": 0.255,
-     "actual": 0.261,
-     "n": 751
+     "predicted": 0.243,
+     "actual": 0.248,
+     "n": 630
     },
     {
-     "predicted": 0.357,
-     "actual": 0.336,
-     "n": 1578
+     "predicted": 0.337,
+     "actual": 0.327,
+     "n": 1304
     },
     {
-     "predicted": 0.451,
-     "actual": 0.43,
-     "n": 2255
+     "predicted": 0.441,
+     "actual": 0.411,
+     "n": 2709
     },
     {
-     "predicted": 0.531,
-     "actual": 0.497,
-     "n": 1831
+     "predicted": 0.551,
+     "actual": 0.51,
+     "n": 2182
     },
     {
-     "predicted": 0.651,
-     "actual": 0.606,
-     "n": 1638
+     "predicted": 0.66,
+     "actual": 0.627,
+     "n": 1344
     },
     {
-     "predicted": 0.744,
-     "actual": 0.733,
-     "n": 221
+     "predicted": 0.743,
+     "actual": 0.742,
+     "n": 186
     },
     {
-     "predicted": 0.821,
-     "actual": 0.825,
-     "n": 103
+     "predicted": 0.861,
+     "actual": 0.848,
+     "n": 79
     }
    ]
   }

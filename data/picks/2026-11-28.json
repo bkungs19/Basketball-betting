@@ -30,7 +30,9 @@
    "n_books": 4,
    "teammates_out": "Kyle Kuzma, Tyler Herro, Jaime Jaquez Jr., Kasparas Jakucionis",
    "out_min_gain": -1.1017073462,
-   "out_usg_gain": 0.0151778485
+   "out_usg_gain": 0.0151778485,
+   "actual": 34.0,
+   "result": "loss"
   },
   {
    "player_name": "Tre Jones",
@@ -58,7 +60,9 @@
    "n_books": 5,
    "teammates_out": "Norman Powell, Caleb Wilson",
    "out_min_gain": -3.4269740658,
-   "out_usg_gain": 0.0013411462
+   "out_usg_gain": 0.0013411462,
+   "actual": 10.0,
+   "result": "loss"
   },
   {
    "player_name": "AJ Dybantsa",
@@ -86,7 +90,9 @@
    "n_books": 5,
    "teammates_out": "",
    "out_min_gain": 0.0,
-   "out_usg_gain": 0.0
+   "out_usg_gain": 0.0,
+   "actual": 16.0,
+   "result": "win"
   },
   {
    "player_name": "Anfernee Simons",
@@ -114,7 +120,9 @@
    "n_books": 5,
    "teammates_out": "LeBron James, Joel Embiid, Dean Wade, Jaylen Brown, Dominick Barlow",
    "out_min_gain": 0.4725114642,
-   "out_usg_gain": -0.008447398
+   "out_usg_gain": -0.008447398,
+   "actual": 9.0,
+   "result": "win"
   },
   {
    "player_name": "Ivica Zubac",
@@ -142,7 +150,9 @@
    "n_books": 4,
    "teammates_out": "T.J. McConnell, Quenton Jackson",
    "out_min_gain": -4.033039336,
-   "out_usg_gain": -0.0143015632
+   "out_usg_gain": -0.0143015632,
+   "actual": 18.0,
+   "result": "loss"
   },
   {
    "player_name": "Moussa Diabate",
@@ -170,7 +180,9 @@
    "n_books": 5,
    "teammates_out": "Grayson Allen",
    "out_min_gain": 3.1625217391,
-   "out_usg_gain": 0.0110182325
+   "out_usg_gain": 0.0110182325,
+   "actual": null,
+   "result": "void"
   },
   {
    "player_name": "Alex Caruso",
@@ -198,7 +210,9 @@
    "n_books": 3,
    "teammates_out": "Jaylin Williams, Aday Mara",
    "out_min_gain": -0.7970478467,
-   "out_usg_gain": -0.0022250863
+   "out_usg_gain": -0.0022250863,
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player_name": "Nate Ament",
@@ -226,7 +240,9 @@
    "n_books": 5,
    "teammates_out": "Kyle Kuzma, Tyler Herro, Jaime Jaquez Jr., Kasparas Jakucionis",
    "out_min_gain": 3.4991819828,
-   "out_usg_gain": 0.005035677
+   "out_usg_gain": 0.005035677,
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player_name": "Jared McCain",
@@ -254,9 +270,11 @@
    "n_books": 6,
    "teammates_out": "Jaylin Williams, Aday Mara",
    "out_min_gain": 7.8502490828,
-   "out_usg_gain": 0.0356315256
+   "out_usg_gain": 0.0356315256,
+   "actual": 14.0,
+   "result": "win"
   }
  ],
- "graded": false,
+ "graded": true,
  "final": true
 }
