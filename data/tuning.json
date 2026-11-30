@@ -1,86 +1,86 @@
 {
- "through": "2026-11-28",
- "lines": 31733,
+ "through": "2026-11-29",
+ "lines": 32909,
  "markets": {
   "points": {
    "label": "Points",
-   "lines": 5015,
-   "shift": 0.042,
-   "weight": 0.29,
-   "over_rate": 0.48,
-   "brier_model": 0.2546,
-   "brier_market": 0.2494,
-   "brier_tuned": 0.2495
+   "lines": 5190,
+   "shift": 0.043,
+   "weight": 0.287,
+   "over_rate": 0.482,
+   "brier_model": 0.2548,
+   "brier_market": 0.2495,
+   "brier_tuned": 0.2496
   },
   "rebounds": {
    "label": "Rebounds",
-   "lines": 4237,
-   "shift": 0.038,
-   "weight": 0.356,
+   "lines": 4381,
+   "shift": 0.039,
+   "weight": 0.329,
    "over_rate": 0.475,
-   "brier_model": 0.2477,
+   "brier_model": 0.248,
    "brier_market": 0.2444,
    "brier_tuned": 0.2441
   },
   "assists": {
    "label": "Assists",
-   "lines": 3452,
-   "shift": 0.034,
-   "weight": 0.306,
-   "over_rate": 0.49,
-   "brier_model": 0.2487,
-   "brier_market": 0.2424,
-   "brier_tuned": 0.2428
+   "lines": 3578,
+   "shift": 0.044,
+   "weight": 0.303,
+   "over_rate": 0.491,
+   "brier_model": 0.2488,
+   "brier_market": 0.2425,
+   "brier_tuned": 0.2429
   },
   "threePointersMade": {
    "label": "3-Pointers",
-   "lines": 3196,
-   "shift": 0.058,
-   "weight": 0.294,
+   "lines": 3316,
+   "shift": 0.059,
+   "weight": 0.332,
    "over_rate": 0.477,
-   "brier_model": 0.247,
-   "brier_market": 0.2429,
-   "brier_tuned": 0.2431
+   "brier_model": 0.2461,
+   "brier_market": 0.2423,
+   "brier_tuned": 0.2425
   },
   "points+rebounds+assists": {
    "label": "Pts+Reb+Ast",
-   "lines": 4140,
-   "shift": 0.058,
-   "weight": 0.308,
-   "over_rate": 0.484,
-   "brier_model": 0.2565,
+   "lines": 4299,
+   "shift": 0.059,
+   "weight": 0.305,
+   "over_rate": 0.485,
+   "brier_model": 0.2563,
    "brier_market": 0.2497,
-   "brier_tuned": 0.25
+   "brier_tuned": 0.2499
   },
   "points+rebounds": {
    "label": "Pts+Reb",
-   "lines": 4709,
-   "shift": 0.041,
-   "weight": 0.347,
-   "over_rate": 0.481,
+   "lines": 4883,
+   "shift": 0.052,
+   "weight": 0.344,
+   "over_rate": 0.483,
    "brier_model": 0.2535,
    "brier_market": 0.2495,
    "brier_tuned": 0.2491
   },
   "points+assists": {
    "label": "Pts+Ast",
-   "lines": 3684,
-   "shift": 0.036,
-   "weight": 0.387,
-   "over_rate": 0.485,
-   "brier_model": 0.2539,
+   "lines": 3834,
+   "shift": 0.037,
+   "weight": 0.385,
+   "over_rate": 0.484,
+   "brier_model": 0.2538,
    "brier_market": 0.2498,
    "brier_tuned": 0.2495
   },
   "rebounds+assists": {
    "label": "Reb+Ast",
-   "lines": 3300,
-   "shift": 0.034,
-   "weight": 0.352,
-   "over_rate": 0.477,
-   "brier_model": 0.2529,
-   "brier_market": 0.2482,
-   "brier_tuned": 0.2479
+   "lines": 3428,
+   "shift": 0.043,
+   "weight": 0.349,
+   "over_rate": 0.48,
+   "brier_model": 0.253,
+   "brier_market": 0.2481,
+   "brier_tuned": 0.248
   }
  }
 }
