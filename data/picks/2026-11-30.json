@@ -30,7 +30,9 @@
    "n_books": 3,
    "teammates_out": "Jaylin Williams, Aday Mara",
    "out_min_gain": -0.2517895992,
-   "out_usg_gain": -0.000644556
+   "out_usg_gain": -0.000644556,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player_name": "De'Aaron Fox",
@@ -58,7 +60,9 @@
    "n_books": 6,
    "teammates_out": "Dylan Harper, Victor Wembanyama",
    "out_min_gain": -1.5605083324,
-   "out_usg_gain": -0.0013092493
+   "out_usg_gain": -0.0013092493,
+   "actual": 22.0,
+   "result": "win"
   },
   {
    "player_name": "Harrison Barnes",
@@ -86,7 +90,9 @@
    "n_books": 3,
    "teammates_out": "Dylan Harper, Victor Wembanyama",
    "out_min_gain": 1.6648888125,
-   "out_usg_gain": 0.0123106541
+   "out_usg_gain": 0.0123106541,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player_name": "Luke Kornet",
@@ -114,7 +120,9 @@
    "n_books": 5,
    "teammates_out": "Dylan Harper, Victor Wembanyama",
    "out_min_gain": 6.4755785437,
-   "out_usg_gain": 0.011385701
+   "out_usg_gain": 0.011385701,
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player_name": "Bilal Coulibaly",
@@ -142,7 +150,9 @@
    "n_books": 4,
    "teammates_out": "",
    "out_min_gain": 0.0,
-   "out_usg_gain": 0.0
+   "out_usg_gain": 0.0,
+   "actual": 0.0,
+   "result": "loss"
   },
   {
    "player_name": "Naz Reid",
@@ -170,7 +180,9 @@
    "n_books": 6,
    "teammates_out": "",
    "out_min_gain": 0.0,
-   "out_usg_gain": 0.0
+   "out_usg_gain": 0.0,
+   "actual": 10.0,
+   "result": "loss"
   },
   {
    "player_name": "Jared McCain",
@@ -198,7 +210,9 @@
    "n_books": 6,
    "teammates_out": "Jaylin Williams, Aday Mara",
    "out_min_gain": 8.3494922163,
-   "out_usg_gain": 0.038592828
+   "out_usg_gain": 0.038592828,
+   "actual": 23.0,
+   "result": "loss"
   },
   {
    "player_name": "Kel'el Ware",
@@ -226,7 +240,9 @@
    "n_books": 2,
    "teammates_out": "Myles Turner, Kasparas Jakucionis",
    "out_min_gain": 1.2674077157,
-   "out_usg_gain": 0.0050128929
+   "out_usg_gain": 0.0050128929,
+   "actual": 11.0,
+   "result": "loss"
   },
   {
    "player_name": "Derik Queen",
@@ -254,7 +270,9 @@
    "n_books": 6,
    "teammates_out": "Dejounte Murray, Herbert Jones, Trey Murphy III, Bennedict Mathurin, Yves Missi",
    "out_min_gain": 3.9546275138,
-   "out_usg_gain": 0.0358533907
+   "out_usg_gain": 0.0358533907,
+   "actual": 11.0,
+   "result": "loss"
   },
   {
    "player_name": "Coby White",
@@ -282,7 +300,9 @@
    "n_books": 4,
    "teammates_out": "",
    "out_min_gain": 0.0,
-   "out_usg_gain": 0.0
+   "out_usg_gain": 0.0,
+   "actual": 36.0,
+   "result": "loss"
   },
   {
    "player_name": "Devin Vassell",
@@ -310,7 +330,9 @@
    "n_books": 2,
    "teammates_out": "Dylan Harper, Victor Wembanyama",
    "out_min_gain": 0.4757999001,
-   "out_usg_gain": -0.0013741696
+   "out_usg_gain": -0.0013741696,
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player_name": "Nikola Joki\u0107",
@@ -338,9 +360,11 @@
    "n_books": 4,
    "teammates_out": "Aaron Gordon, Jamal Murray, DeMar DeRozan, Christian Braun, Spencer Jones",
    "out_min_gain": -3.3355618271,
-   "out_usg_gain": 0.0128174522
+   "out_usg_gain": 0.0128174522,
+   "actual": 51.0,
+   "result": "loss"
   }
  ],
- "graded": false,
+ "graded": true,
  "final": false
 }
