@@ -8157,6 +8157,30 @@ season,season_type,game_id,game_date,team,team_name,opp,opp_name,home,player_id,
 2026-27,regular,401910073,2026-12-01,PHX,Phoenix Suns,LAC,LA Clippers,1,5041953,Koa Peat,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-27,regular,401910073,2026-12-01,PHX,Phoenix Suns,LAC,LA Clippers,1,5105977,Rasheer Fleming,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-27,regular,401910073,2026-12-01,PHX,Phoenix Suns,LAC,LA Clippers,1,4280245,Jamaree Bouyea,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4397002,Ayo Dosunmu,1,0,37.0,6.0,4.0,1.0,3.0,0.0,1.0,0.0,0.0,3.0,3.0,14.0,0.0,5.0,0.0,1.0,-2.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4433247,Jonathan Kuminga,1,0,35.0,20.0,7.0,1.0,6.0,4.0,3.0,0.0,4.0,5.0,7.0,15.0,2.0,4.0,4.0,6.0,9.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4431671,Jaden McDaniels,1,0,30.0,17.0,7.0,2.0,5.0,2.0,2.0,0.0,0.0,5.0,7.0,15.0,3.0,5.0,0.0,0.0,-1.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,3032976,Rudy Gobert,1,0,29.0,13.0,12.0,6.0,6.0,3.0,0.0,1.0,0.0,3.0,6.0,15.0,0.0,1.0,1.0,4.0,4.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4432847,Terrence Shannon Jr.,1,0,29.0,17.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0,2.0,5.0,11.0,3.0,5.0,4.0,6.0,-1.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,3136196,Trey Lyles,0,0,24.0,11.0,9.0,4.0,5.0,3.0,0.0,0.0,0.0,1.0,4.0,7.0,3.0,5.0,0.0,0.0,7.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4592492,Bones Hyland,0,0,22.0,16.0,5.0,2.0,3.0,8.0,2.0,0.0,3.0,0.0,5.0,13.0,3.0,6.0,3.0,6.0,10.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,5279133,Joan Beringer,0,0,18.0,8.0,7.0,4.0,3.0,0.0,1.0,3.0,0.0,1.0,4.0,4.0,0.0,0.0,0.0,0.0,4.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4592979,Zyon Pullin,0,0,13.0,5.0,1.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,2.0,5.0,1.0,2.0,0.0,0.0,17.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4895758,Cody Williams,0,0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,-2.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,4433569,Johni Broome,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-27,regular,401910074,2026-12-01,MIN,Minnesota Timberwolves,POR,Portland Trail Blazers,0,5061585,Isaiah Evans,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4431736,Toumani Camara,1,0,38.0,26.0,4.0,1.0,3.0,0.0,1.0,0.0,1.0,1.0,10.0,16.0,6.0,10.0,0.0,0.0,7.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4683021,Deni Avdija,1,0,35.0,20.0,15.0,2.0,13.0,7.0,1.0,2.0,5.0,4.0,5.0,14.0,0.0,5.0,10.0,13.0,0.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,5105565,Donovan Clingan,1,0,35.0,17.0,13.0,4.0,9.0,3.0,1.0,3.0,0.0,2.0,7.0,12.0,0.0,3.0,3.0,5.0,-13.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4279888,Ja Morant,1,0,29.0,12.0,4.0,1.0,3.0,3.0,0.0,1.0,2.0,1.0,4.0,14.0,1.0,4.0,3.0,3.0,7.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,5081727,Sidy Cissoko,1,0,25.0,4.0,3.0,2.0,1.0,1.0,0.0,0.0,0.0,4.0,2.0,7.0,0.0,4.0,0.0,0.0,-20.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,3995,Jrue Holiday,0,0,30.0,10.0,3.0,1.0,2.0,8.0,0.0,0.0,2.0,2.0,4.0,13.0,1.0,6.0,1.0,1.0,-8.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4683678,Scoot Henderson,0,0,28.0,11.0,3.0,0.0,3.0,2.0,2.0,2.0,1.0,3.0,5.0,10.0,0.0,3.0,1.0,2.0,-8.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4066399,Micah Potter,0,0,12.0,0.0,4.0,1.0,3.0,0.0,0.0,0.0,0.0,3.0,0.0,3.0,0.0,2.0,0.0,0.0,-16.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4592435,Branden Carlson,0,0,9.0,4.0,2.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,2.0,3.0,0.0,1.0,0.0,0.0,6.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4593043,John Tonje,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,6606,Damian Lillard,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-27,regular,401910074,2026-12-01,POR,Portland Trail Blazers,MIN,Minnesota Timberwolves,1,4703889,Jayson Kent,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-27,regular,401910075,2026-12-01,GS,Golden State Warriors,UTAH,Utah Jazz,1,4709138,Brandin Podziemski,1,0,36.0,21.0,3.0,0.0,3.0,5.0,2.0,0.0,2.0,2.0,7.0,14.0,3.0,8.0,4.0,5.0,-10.0
 2026-27,regular,401910075,2026-12-01,GS,Golden State Warriors,UTAH,Utah Jazz,1,5175737,Yaxel Lendeborg,1,0,34.0,22.0,8.0,5.0,3.0,3.0,2.0,0.0,6.0,2.0,7.0,15.0,4.0,9.0,4.0,7.0,1.0
 2026-27,regular,401910075,2026-12-01,GS,Golden State Warriors,UTAH,Utah Jazz,1,6589,Draymond Green,1,0,24.0,7.0,0.0,0.0,0.0,1.0,4.0,1.0,1.0,0.0,1.0,4.0,1.0,4.0,4.0,4.0,-12.0
