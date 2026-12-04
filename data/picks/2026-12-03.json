@@ -30,7 +30,9 @@
    "n_books": 6,
    "teammates_out": "Norman Powell",
    "out_min_gain": 5.7847352729,
-   "out_usg_gain": 0.0229270956
+   "out_usg_gain": 0.0229270956,
+   "actual": 18.0,
+   "result": "loss"
   },
   {
    "player_name": "Jarrett Allen",
@@ -58,7 +60,9 @@
    "n_books": 6,
    "teammates_out": "",
    "out_min_gain": 0.0,
-   "out_usg_gain": 0.0
+   "out_usg_gain": 0.0,
+   "actual": 23.0,
+   "result": "loss"
   },
   {
    "player_name": "Josh Okogie",
@@ -86,7 +90,9 @@
    "n_books": 4,
    "teammates_out": "Svi Mykhailiuk, Josh Green",
    "out_min_gain": 1.8625677302,
-   "out_usg_gain": 0.0184204979
+   "out_usg_gain": 0.0184204979,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player_name": "Brice Sensabaugh",
@@ -114,7 +120,9 @@
    "n_books": 6,
    "teammates_out": "Svi Mykhailiuk, Josh Green",
    "out_min_gain": 1.5060966037,
-   "out_usg_gain": 0.0165683291
+   "out_usg_gain": 0.0165683291,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player_name": "Jrue Holiday",
@@ -142,7 +150,9 @@
    "n_books": 5,
    "teammates_out": "Robert Williams III, Damian Lillard",
    "out_min_gain": -0.053373435,
-   "out_usg_gain": 0.0131404956
+   "out_usg_gain": 0.0131404956,
+   "actual": 15.0,
+   "result": "loss"
   },
   {
    "player_name": "Darryn Peterson",
@@ -170,9 +180,11 @@
    "n_books": 4,
    "teammates_out": "Svi Mykhailiuk, Josh Green",
    "out_min_gain": 1.7233403023,
-   "out_usg_gain": -0.000334822
+   "out_usg_gain": -0.000334822,
+   "actual": 1.0,
+   "result": "win"
   }
  ],
- "graded": false,
+ "graded": true,
  "final": true
 }
