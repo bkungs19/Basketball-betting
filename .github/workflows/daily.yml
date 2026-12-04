@@ -8,14 +8,16 @@ name: daily picks
 # before tip-off, so they never depend on GitHub's timing. Later runs keep the
 # final picks and skip the odds fetch. Actions minutes are free for public
 # repos, so the wait costs nothing.
+# Stopped 2026-12-04 at Brandon's request: no scheduled runs. To restart, put these back under
+# "on:" and set STOPPED = None in bb/config.py.
+#   schedule:
+#     - cron: "7 8 * * *"
+#     - cron: "7 10 * * *"
+#     - cron: "7 12 * * *"
+#     - cron: "7 14 * * *"
+#     - cron: "7 16 * * *"
+#     - cron: "7 18 * * *"
 on:
-  schedule:
-    - cron: "7 8 * * *"
-    - cron: "7 10 * * *"
-    - cron: "7 12 * * *"
-    - cron: "7 14 * * *"
-    - cron: "7 16 * * *"
-    - cron: "7 18 * * *"
   workflow_dispatch:
 permissions:
   contents: write

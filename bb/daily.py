@@ -9,7 +9,7 @@ import time
 import pandas as pd
 
 from . import features, grade, lines, predict, pricing, site, stats, tune
-from .config import DATA, ET, HISTORY_SEASONS, MIN_EV
+from .config import DATA, ET, HISTORY_SEASONS, MIN_EV, STOPPED
 from .model import PropModel
 
 TOP_PROPS = 25  # one per player, best expected value first; Brandon bets the top 5 or 10 as singles
@@ -52,6 +52,8 @@ def pregame_wait(lead=PREGAME_LEAD, longest=LONGEST_WAIT) -> bool:
     refreshes the picks with the latest lines and injury news. Returns whether
     that refresh is due.
     """
+    if STOPPED:
+        return False
     now = dt.datetime.now(dt.timezone.utc)
     games = [g for g in stats.todays_games(now.astimezone(ET).date()) if g["season_type"] in stats.SEASON_TYPES]
     tips = [t for t in (dt.datetime.fromisoformat(g["start"]) for g in games) if t > now]
@@ -94,6 +96,11 @@ def run(day: dt.date | None = None, offline: bool = False, final: bool = False):
         stats.update_season(season)
     box = features.prepare_box(stats.load_all(seasons))
     grade.grade_all(box, day.isoformat())
+
+    if STOPPED:
+        print(f"{day}: picks are stopped (since {STOPPED}); graded past picks only")
+        site.build(day)
+        return
 
     picks_path = grade.PICKS_DIR / f"{day.isoformat()}.json"
     games = [] if offline else [g for g in stats.todays_games(day) if g["season_type"] in stats.SEASON_TYPES]

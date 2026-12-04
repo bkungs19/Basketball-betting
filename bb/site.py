@@ -7,7 +7,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 
-from .config import DATA, MIN_EV, SITE
+from .config import DATA, MIN_EV, SITE, STOPPED
 from .grade import history
 from .tune import load as load_tuning
 
@@ -85,6 +85,7 @@ def build(day: dt.date):
         "tuning": load_tuning(),
         "books": BOOKS,
         "min_ev": MIN_EV,
+        "stopped": STOPPED,
     }
     (SITE / "picks.json").write_text(json.dumps(payload, default=str))
     html = TEMPLATE.replace("__DATA__", json.dumps(payload, default=str).replace("</", "<\\/"))
@@ -167,7 +168,7 @@ const made = D.today && D.today.generated_at;
 const minEv = D.min_ev ?? 0;  // picks at or below this expected value aren't shown
 const evFloor = (minEv * 100).toFixed(0) + '%';
 document.getElementById('updated').textContent =
-  fmtDate(D.date) + (made ? (D.today.final ? ' · final picks made ' : ' · early picks made ') + stamp(made) : ' · checked ' + stamp(D.built_at));
+  D.stopped ? 'Picks stopped ' + fmtDate(D.stopped) : fmtDate(D.date) + (made ? (D.today.final ? ' · final picks made ' : ' · early picks made ') + stamp(made) : ' · checked ' + stamp(D.built_at));
 
 // Teammates ruled out tonight, and what this player has picked up in past games without them
 const outText = l => l.teammates_out ? `<div class="small">${esc(l.teammates_out)} out tonight${Math.abs(l.out_min_gain || 0) >= 0.5 || Math.abs(l.out_usg_gain || 0) >= 0.005
@@ -193,6 +194,10 @@ let marketFilter = 'All';
 function renderProps() {
   const rows = rankedProps();
   const el = document.getElementById('props');
+  if (D.stopped) {
+    el.innerHTML = `<h2>Picks are stopped</h2><div class="card empty muted">The daily picks were shut down on ${fmtDate(D.stopped)}. The final record is below.</div>`;
+    return;
+  }
   if (!D.today) {
     el.innerHTML = `<h2>Today's top player props</h2><div class="card empty muted">No NBA games with prop lines today. Picks appear here on game days, usually by about noon Eastern.</div>`;
     return;

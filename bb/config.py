@@ -42,3 +42,6 @@ EARLY_SEASON_GAMES = 5
 EARLY_SEASON_MODEL_WEIGHT = 0.3
 
 MIN_EV = 0.04  # only picks with expected value above 4% are shown (his request)
+# Brandon shut the picks down on this date. Runs only grade past picks and rebuild the page;
+# no lines, picks or emails. To restart: set this to None and restore the schedule in daily.yml.
+STOPPED = "2026-12-04"

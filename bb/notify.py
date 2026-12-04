@@ -13,7 +13,7 @@ import subprocess
 
 import pandas as pd
 
-from .config import ET, MIN_EV
+from .config import ET, MIN_EV, STOPPED
 from .grade import PICKS_DIR
 from .site import ranked_props
 
@@ -58,6 +58,9 @@ def _gh(*args: str) -> str:
 
 def send(day: dt.date | None = None, dry_run: bool = False) -> None:
     """Open today's picks issue (once) and close earlier ones. Needs GH_TOKEN with issues: write."""
+    if STOPPED:
+        print(f"picks are stopped (since {STOPPED}), so no email")
+        return
     day = day or dt.datetime.now(ET).date()
     path = PICKS_DIR / f"{day.isoformat()}.json"
     picks = json.loads(path.read_text()) if path.exists() else {}
